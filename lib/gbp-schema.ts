@@ -188,7 +188,7 @@ export const gbpFAQs = [
   },
   {
     question: "What is the average home price in Las Vegas in 2026?",
-    answer: "As of January 2026, the Las Vegas median home price is $450,000, up 4.2% year-over-year. Henderson's median is slightly higher at $485,000. Luxury communities like Summerlin average $625,000, while The Ridges averages $2.5 million. Contact Dr. Jan for current market data.",
+    answer: "Las Vegas REALTORS® reported a $476,000 median for existing single-family homes in Southern Nevada in November 2026, 2.7% below a year earlier. Rechat market data puts ZIP 89134, home to most of Sun City Summerlin, at a $444,944 median that month. Ask Dr. Jan for recent Sun City Summerlin sales.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",
